@@ -1,5 +1,5 @@
 package org.example;
-
+//
 // New IDE
 public class Main {
     public static void main(String[] args) {
